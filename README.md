@@ -1,4 +1,4 @@
-# WALA
+# WALA [ICLR 2027]
 
 Project page: [WALA Project Page](https://liujiahao2077.github.io/WALA.github.io/)
 
